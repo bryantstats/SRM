@@ -93,83 +93,50 @@ Calculate the value of the F-statistics used to test the hypothesis that $\beta_
 
 **Problem 4** 
 
-An automobile insurance company wants to use gender ($x_1 = 0$, if female and $x_1 = 1, if male$) and traffic penalty point ($x)2$) to predict the number of claims ($y$).  The observed values of these variables for a sample of six motorists are given by:
+The regression model is $y=\beta_0 + \beta_1x+\epsilon$. There are six observations. The summary statistics are: 
+\begin{align*} 
+\sum{y_i} &= 58, \\
+\sum{x_i}&=21, \\
+\sum x_i^2 &= 91, \\
+\sum x_iy_i &= 259, \\
+\sum y_i^2 &= 754
+\end{align*}
 
-| Motorist | 1 | 2 | 3 | 4 | 5 | 6 |
-|:----------|:---|:---|:---|:---|:---|:---|
-| $x_1$    | 0 | 0 | 0 | 1 | 1 | 1 |
-| $x_2$    | 0 | 1 | 2 | 0 | 1 | 2 |
-| $y$      | 1 | 0 | 2 | 1 | 3 | 5 |
+Calculate the least squares estimate of $\beta_1$.
 
-You are using the following model:
-
-$$
-y_i = \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \epsilon_i, \quad i = 1, 2,..., 6
-$$
-You have determine 
-
-$$
-(X'X)^{-1} = \frac{1}{12} \begin{bmatrix}
-7 & -4 & -3\\
--4 & 8 & 0 \\
--3 & 0 & 3
-\end{bmatrix}
-$$
-
-Determine $\hat{\beta_2}$.
-
-(A) -0.25
-(B) 0.25
-(C) 1.25
-(D) 2.00
-(E) 4.25
+(A) 3.0
+(B) 3.2
+(C) 3.4
+(D) 3.6
+(E) 3.8
 
 **Problem 5** 
 
-You are performing a multiple regression of the form:
+You fit a multiple linear regression to a data of 20 observation and 4 predictors. You have determined that the coefficient of determination of the model is 0.8. Calculate the F-statistics to test the significant of the model.
 
-$$
-y_i = \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \epsilon_i
-$$
-You have obtain the following data
+(A) 4
+(B) 8
+(C) 12
+(D) 15
+(E) 18
 
-| $y$ | $x_1$ | $x_2$ |
-|:-----|:-------|:-------|
-| 1   | -1    | -1    |
-| 2   | 1     | -1    |
-| 3   | -1    | 1     |
-| 4   | 1     | 1     |
+**Problem 6** 
 
-Determine $\hat{\beta_0}+\hat{\beta_1}+\hat{\beta_2}$
+You are given the following for a model of vehicle claim counts by policy
 
-(A) 3.5
-(B) 4.0 
-(C) 4.5
-(D) 5.0
-(E) 5.5
+-   The response distribution is Poisson and the link function is a log link function
 
+-   The parameters are given as follows.
 
-**Problem 6**
+![](images/a5.png){width="80%"}
 
-The following two models were fit to 18 observations:
+Calculate the predicted claim count for a policy with one adult driver and one youthful driver.
 
-Model 1: $y = \beta_0 + \beta_1 x_1 + \beta_2 x_2 + \epsilon$ \
-Model 2: $y = \beta_0 + \beta_1 x_1 + \beta_2 x_2 + \beta_3 x_1x_2 +\beta_4 x_1^2 +\beta_5 x_2^2 + \epsilon$
-
-The result of the regression are:
-
-| Model Number | Error Sum of Squares | Regression Sum of Squares |
-|:--------------|:----------------------|:---------------------------|
-| 1            | 102                  | 23                        |
-| 2            | 78                   | 47                        |
-
-Calculate the value of the F-statistics used to test the hypothesis that $\beta_3 = \beta_4 =\beta_5 = 0$
-
-(A) Less than 1.30
-(B) At least 1.30, but less than 1.40
-(C) At least 1.40, but less than 1.50
-(D) At least 1.50, but less than 1.60
-(E) At least 1.60
+(A) Less than 0.072
+(B) At least 0.072, but less than 0.074
+(C) At least 0.074, but less than 0.076
+(D) At least 0.076, but less than 0.078
+(E) At least 0.078
 
 **Problem 7** 
 
