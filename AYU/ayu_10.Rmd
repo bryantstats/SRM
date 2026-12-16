@@ -2,8 +2,17 @@
 title: "Week 10 - AYU - Individual"
 output:
   pdf_document: default
-  word_document: default
   html_document: default
+# Single source for both published versions. Knitting builds:
+#   AYU/ayu_10.pdf                -> bryantstats.github.io/SRM/AYU/ayu_10.pdf
+#   ayu_individual/ayu10.html     -> bryantstats.github.io/SRM/ayu_individual/ayu10.html
+knit: (function(input, ...) {
+    d <- dirname(normalizePath(input));
+    rmarkdown::render(input, output_format = "pdf_document", envir = new.env());
+    rmarkdown::render(input, output_format = "html_document",
+                      output_dir = file.path(d, "..", "ayu_individual"),
+                      output_file = "ayu10.html", envir = new.env())
+  })
 ---
 
 ```{r setup, include=FALSE}
