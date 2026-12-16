@@ -1,27 +1,21 @@
 ---
 title: "Week 10 - AYU - Individual"
-output:
-  pdf_document: default
-  html_document: default
-# Single source for both published versions. Knitting builds:
-#   ayu_individual/ayu10.html  -> bryantstats.github.io/SRM/ayu_individual/ayu10.html
-#   AYU/ayu_10.pdf             -> bryantstats.github.io/SRM/AYU/ayu_10.pdf
-knit: (function(input, ...) {
-    d <- dirname(normalizePath(input));
-    rmarkdown::render(input, output_format = "html_document",
-                      output_file = "ayu10.html", envir = new.env());
-    rmarkdown::render(input, output_format = "pdf_document",
-                      output_dir = file.path(d, "..", "AYU"),
-                      output_file = "ayu_10.pdf", envir = new.env())
-  })
+# Single source for both published versions. From this folder, run:
+#   quarto render ayu_10.qmd --to html                       # -> ayu_individual/ayu10.html
+#   quarto render ayu_10.qmd --to pdf --output-dir ../AYU    # -> AYU/ayu_10.pdf
+format:
+  html:
+    toc: true
+    toc-title: "Problems"
+    embed-resources: true
+    output-file: ayu10.html
+  pdf:
+    toc: true
+    toc-title: "Problems"
+    output-file: ayu_10.pdf
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
-
-
-**Problem 1** 
+## Problem 1
 
 An automobile insurance company wants to use gender ($x_1 = 0$, if female and $x_1 = 1$, if male) and traffic penalty point ($x_2$) to predict the number of claims ($y$).  The observed values of these variables for a sample of six motorists are given by:
 
@@ -54,7 +48,7 @@ Determine $\hat{\beta_2}$.
 (D) 2.00
 (E) 4.25
 
-**Problem 2** 
+## Problem 2
 
 You are performing a multiple regression of the form:
 
@@ -79,7 +73,7 @@ Determine $\hat{\beta_0}+\hat{\beta_1}+\hat{\beta_2}$
 (E) 5.5
 
 
-**Problem 3** 
+## Problem 3
 
 The following two models were fit to 18 observations:
 
@@ -101,7 +95,7 @@ Calculate the value of the F-statistic used to test the hypothesis that $\beta_3
 (D) At least 1.50, but less than 1.60
 (E) At least 1.60
 
-**Problem 4** 
+## Problem 4
 
 The regression model is $y=\beta_0 + \beta_1x+\epsilon$. There are six observations. The summary statistics are: 
 \begin{align*} 
@@ -120,7 +114,7 @@ Calculate the least squares estimate of $\beta_1$.
 (D) 3.6
 (E) 3.8
 
-**Problem 5** 
+## Problem 5
 
 You fit a multiple linear regression to a data set of 20 observations and 4 predictors. You have determined that the coefficient of determination of the model is 0.8. Calculate the F-statistic to test the significance of the model.
 
@@ -130,7 +124,7 @@ You fit a multiple linear regression to a data set of 20 observations and 4 pred
 (D) 15
 (E) 18
 
-**Problem 6** 
+## Problem 6
 
 You are given the following for a model of vehicle claim counts by policy
 
@@ -148,7 +142,7 @@ Calculate the predicted claim count for a policy with one adult driver and one y
 (D) At least 0.076, but less than 0.078
 (E) At least 0.078
 
-**Problem 7** 
+## Problem 7
 
 A professor ran an experiment in three sections of a psychology course to show that the more digits in a number, the more difficult it is to remember. The following variables were used in a multiple regression:
 
@@ -173,7 +167,7 @@ Determine the F statistic used to test whether class section is a significant va
 (E) 8.3
 
 
-**Problem 8** 
+## Problem 8
 
 You are determining the relationship of salary ($y$) to experience ($x_1$) for both men ($x_2 = 1$) and women ($x_2 = 0$). You fit the model
 
@@ -203,7 +197,7 @@ Determine the F-ratio to test whether the linear relationship between salary and
 (D) 4.1
 (E) 6.2
 
-**Problem 9**
+## Problem 9
 
 Determine which of the following pairs of distribution and link function is the most appropriate to model if a person is hospitalized or not.
 
@@ -214,7 +208,7 @@ Determine which of the following pairs of distribution and link function is the 
 (E) It cannot be determined from the information given. 
 
 
-**Problem 10** 
+## Problem 10
 
 From an investigation of the residuals of fitting a linear regression by ordinary
 least squares it is clear that the spread of the residuals increases as the predicted
@@ -236,7 +230,7 @@ constant.
 (E) The correct answer is not given by (A), (B), (C), or (D).
 
 
-**Problem 11** 
+## Problem 11
 
 An analyst is modeling the probability of a certain phenomenon occurring. The
 analyst has observed that the simple linear model currently in use results in
@@ -254,7 +248,7 @@ model into only predicting values between 0 and 1.
 (E) None of the above.
 
 
-**Problem 12**
+## Problem 12
 
 You are given:
 
@@ -285,7 +279,7 @@ Calculate the forecast error,  $y_{19} - \hat{y}_{19}$
 (D) 8
 (E) 18 
 
-**Problem 13**
+## Problem 13
 
 You are given:
 
@@ -314,7 +308,7 @@ Calculate the standard error of the 9 step-ahead forecast, $\hat{y}_{19}$.
 (D) 12
 (E) 16 
 
-**Problem 14**
+## Problem 14
 
 
 A random walk is expressed as
@@ -338,7 +332,7 @@ III\. If $\sigma^2_c > 0$, then the random walk is nonstationary in the variance
 (E) The correct answer is not given by (A), (B), (C), or (D). 
 
 
-**Problem 15**
+## Problem 15
 
 A stationary autoregressive model of order one can be written as
 
@@ -352,7 +346,7 @@ Determine which of the following statements about this model is false
 (D) If the parameter $\beta_1 = 1$, then the model is a random walk.
 (E) Only the immediate past value, $y_{t-1}$, is used as a predictor for $y_t$ . 
 
-**Problem 16**
+## Problem 16
 
 Determine which of the following indicates that a nonstationary time series can be
 represented as a random walk
@@ -371,7 +365,7 @@ deviation of the differenced series.
 (D) I, II and III
 (E) The correct answer is not given by (A), (B), (C), or (D).
 
-**Problem 17**
+## Problem 17
 
 You are given two models:
 
@@ -407,7 +401,7 @@ parameter $\mu_c = 0$
 (E) The correct answer is not given by (A), (B), (C), or (D). 
 
 
-**Problem 18**
+## Problem 18
 
 A classification tree is being constructed to predict if an insurance policy will
 lapse. A random sample of 100 policies contains 30 that lapsed. You are
@@ -438,7 +432,7 @@ III\. Split 1 is preferred based on having fewer classification errors.
 (D) I, II, and III
 (E) The correct answer is not given by (A), (B), (C), or (D)
 
-**Problem 19** 
+## Problem 19
 
 Determine which of the following statements about random forests is/are true?
 
@@ -457,7 +451,7 @@ decorrelated.
 (D) II and III only
 (E) The correct answer is not given by (A), (B), (C), or (D).
 
-**Problem 20** 
+## Problem 20
 
 Determine which of the following statements concerning decision tree pruning
 is/are true.
@@ -475,7 +469,7 @@ large tree.
 (D) II and III only
 (E) The correct answer is not given by (A), (B), (C), or (D). 
 
-**Problem 21** 
+## Problem 21
 
 Each picture below represents a two-dimensional space where observations are
 classified into two categories. The categories are represented by light and dark
@@ -491,7 +485,7 @@ Determine which space can be modeled with no error by a classification tree.
 (D) I, II, and III
 (E) The correct answer is not given by (A), (B), (C), or (D).
 
-**Problem 22**
+## Problem 22
 
 Determine which of the following considerations may make decision trees
 preferable to other statistical learning methods.
@@ -509,7 +503,7 @@ III\. Decision trees are easier to explain than linear regression methods.
 (E) The correct answer is not given by (A), (B), (C), or (D).
 
 
-**Problem 23** 
+## Problem 23
 
 You are given the following four observations:
 
@@ -524,7 +518,7 @@ Calculate the intercluster dissimilarity between the clusters $\{x_1, x_2\}$ and
 (D) 10.8
 (E) 11.7
 
-**Problem 24** 
+## Problem 24
 
 Determine which of the following statements is/are true.
 
@@ -543,7 +537,7 @@ hierarchical clustering algorithm does not.
 (D) I, II and III
 (E) The correct answer is not given by (A), (B), (C), or (D)
 
-**Problem 25** 
+## Problem 25
 
 You are performing a K-means clustering algorithm on a set of data. The data has
 been initialized randomly with 3 clusters as follows:
@@ -574,7 +568,9 @@ Calculate the number of data points in this cluster.
 (D) 3
 (E) 4
 
-**Problem 26** (SRM - Sample Question 16)
+## Problem 26
+
+*(SRM - Sample Question 16)*
 
 Determine which of the following statements is applicable to K-means clustering
 and is not applicable to hierarchical clustering.
@@ -593,7 +589,9 @@ cluster.
 
 (E) None of (A), (B), (C), or (D) meet the stated criterion.
 
-**Problem 27** (SRM - Sample Question 32)
+## Problem 27
+
+*(SRM - Sample Question 32)*
 
 You are given a set of n observations, each with p features.
 Determine which of the following statements is/are true with respect to clustering
@@ -614,7 +612,9 @@ part of an exploratory data analysis.
 (D) II and III only
 (E) The correct answer is not given by (A), (B), (C), or (D).
 
-**Problem 28** (SRM - Sample Question 5)
+## Problem 28
+
+*(SRM - Sample Question 5)*
 
 Consider the following statements:
 
@@ -637,7 +637,9 @@ Determine which of the statements are correct.
 (D) Statements II, III, and IV only
 (E) Statements I, II, III, and IV are all correct
 
-**Problem 29** (SRM - Sample Question 6)
+## Problem 29
+
+*(SRM - Sample Question 6)*
 
 Consider the following statements:
 
@@ -662,7 +664,9 @@ Determine which of the statements are correct.
 (E) Statements II and IV only
 
 
-**Problem 30** (SRM - Sample Question 30)
+## Problem 30
+
+*(SRM - Sample Question 30)*
 
 Principal component analysis is applied to a large data set with four variables.
 Loadings for the first four principal components are estimated.
